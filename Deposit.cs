@@ -22,14 +22,8 @@ namespace TDDProject
             return false;
         }
 
-        public void Add(double sum)
-        {
-            Amount += sum;
-        }
+        public void Add(double sum) => Amount += sum;
 
-        public void AddPercent()
-        {
-            Amount += Amount * (Percent / 100);
-        }
+        public void AddPercent() => Amount += Amount * (Percent / 100);
     }
 }
